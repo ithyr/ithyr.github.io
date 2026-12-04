@@ -83,11 +83,12 @@ a:hover { color: var(--text); }
 }
 
 .headshot {
-  width: 155px;
-  height: 175px;
+  width: 180px;
+  height: 225px;
   object-fit: cover;
   object-position: center;
   border-radius: 2px;
+  flex-shrink: 0;
 }
 
 .intro-text {
@@ -98,11 +99,6 @@ a:hover { color: var(--text); }
   .intro {
     flex-direction: column;
     gap: 18px;
-  }
-
-  .headshot {
-    width: 130px;
-    height: 145px;
   }
 }
 
@@ -169,13 +165,4 @@ h1 {
 /* Section and subsection headings */
 h2, h3 {
   color: var(--forest-green);
-}
-
-.headshot {
-  width: 180px;
-  height: 225px;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 2px;
-  flex-shrink: 0;
 }
