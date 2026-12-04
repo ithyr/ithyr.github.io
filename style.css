@@ -1,11 +1,13 @@
 /* Minimal academic website — edit the variables below to adjust the look. */
 :root {
-  --background: #faf9f6;
+  --background: #ffffff;
   --text: #29332f;
   --muted: #69736d;
-  --rule: #dfe2dc;
+  --rule: #e2e6e2;
   --link: #426457;
   --content-width: 760px;
+  --navy: #203b5a;
+  --forest-green: #365c48;
 }
 
 * { box-sizing: border-box; }
@@ -131,4 +133,14 @@ footer p { margin: 0; }
   }
   .top-links { margin-top: 18px; }
   body { font-size: 16px; }
+}
+
+/* Name at the top of the page */
+h1 {
+  color: var(--navy);
+}
+
+/* Section and subsection headings */
+h2, h3 {
+  color: var(--forest-green);
 }
