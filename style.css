@@ -170,3 +170,12 @@ h1 {
 h2, h3 {
   color: var(--forest-green);
 }
+
+.headshot {
+  width: 155px;
+  height: 175px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
